@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ifim</string>
+    <string name="title_activity_main">ifim</string>
+    <string name="package_name">ifim.shop.app</string>
+    <string name="custom_url_scheme">ifim.shop.app</string>
+</resources>
